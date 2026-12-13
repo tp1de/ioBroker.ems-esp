@@ -47,9 +47,7 @@ German ioBroker forum: https://forum.iobroker.net/topic/45862/neuer-adapter-ems-
 
 
 ## Changelog
-
-
-### **WORK IN PROGRESS**
+### 7.0.10 (2026-12-13)
 * Update for ems-esp 3.10.x - read with api key is mandatory !
 * I can't test backward compatibility for versions <3.10.x 
 * Do not install this version, when your ems-esp version is still 3.9.x
@@ -69,9 +67,6 @@ German ioBroker forum: https://forum.iobroker.net/topic/45862/neuer-adapter-ems-
 ### 7.0.6 (2026-06-20)
 * dependabot updates 
 * fixing errors while restarting adapter
-
-### 7.0.4 (2026-06-20)
-* fixing issue on main
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 
