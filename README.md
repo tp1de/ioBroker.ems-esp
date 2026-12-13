@@ -52,6 +52,7 @@ German ioBroker forum: https://forum.iobroker.net/topic/45862/neuer-adapter-ems-
 ### **WORK IN PROGRESS**
 * Update for ems-esp 3.10.x - read with api key is mandatory !
 * I can't test backward compatibility for versions <3.10.x 
+* Do not install this version, when your ems-esp version is still 3.9.x
 * The port of the syslog server is reported to js-controller 8, which warns when a port is used twice
 
 ### 7.0.9 (2026-11-13)
