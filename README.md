@@ -47,6 +47,10 @@ German ioBroker forum: https://forum.iobroker.net/topic/45862/neuer-adapter-ems-
 
 
 ## Changelog
+### Work in Progress
+* Update for ems-esp 3.10.x
+
+
 ### 7.0.10 (2026-12-13)
 * Update for ems-esp 3.10.x - read with api key is mandatory !
 * I can't test backward compatibility for versions <3.10.x 
