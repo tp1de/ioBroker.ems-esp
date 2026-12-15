@@ -47,10 +47,8 @@ German ioBroker forum: https://forum.iobroker.net/topic/45862/neuer-adapter-ems-
 
 
 ## Changelog
-
-### **WORK IN PROGRESS**
+### 7.1.0 (2026-12-15)
 * Update for ems-esp 3.10.x
-
 
 ### 7.0.10 (2026-12-13)
 * Update for ems-esp 3.10.x - read with api key is mandatory !
@@ -68,10 +66,6 @@ German ioBroker forum: https://forum.iobroker.net/topic/45862/neuer-adapter-ems-
 ### 7.0.7 (2026-06-29)
 * dependabot updates
 * fixing issues detected by repository checker
-
-### 7.0.6 (2026-06-20)
-* dependabot updates 
-* fixing errors while restarting adapter
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 

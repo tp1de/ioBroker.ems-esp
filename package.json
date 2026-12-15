@@ -1,6 +1,6 @@
 {
   "name": "iobroker.ems-esp",
-  "version": "7.0.10",
+  "version": "7.1.0",
   "description": "EMS-ESP and KM200 Interface",
   "author": {
     "name": "Thomas Petrick",

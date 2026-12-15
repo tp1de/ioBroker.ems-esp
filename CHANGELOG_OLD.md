@@ -1,7 +1,11 @@
 * older changes
+## 7.0.6 (2026-06-20)
+* dependabot updates 
+* fixing errors while restarting adapter
+
+
 ## 7.0.4 (2026-06-20)
 * fixing issue on main
-
 
 ## 7.0.3 (2026-05-30)
 * dependabot updates

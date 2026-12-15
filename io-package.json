@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "ems-esp",
-    "version": "7.0.10",
+    "version": "7.1.0",
     "news": {
+      "7.1.0": {
+        "en": "Update for ems-esp 3.10.x",
+        "de": "Update für EMS-ESP 3.10.x",
+        "ru": "Обновление для ems-esp 3.10.x",
+        "pt": "Update do ems-esp 3.10.x",
+        "nl": "Update voor ems-esp 3.10.x",
+        "fr": "Mise à jour 3.10.x d'ems-esp",
+        "it": "Update ems-esp 3.10.x",
+        "es": "Actualización a ems-esp 3.10.x",
+        "pl": "Aktualizacja dla ems-esp 3.10.x",
+        "uk": "Оновлення для ems-esp 3.10.x",
+        "zh-cn": "ems-esp 3.10.x 的更新"
+      },
       "7.0.10": {
         "en": "Update for ems-esp 3.10.x - read with api key is mandatory !\nI can't test backward compatibility for versions <3.10.x \nDo not install this version, when your ems-esp version is still 3.9.x\nThe port of the syslog server is reported to js-controller 8, which warns when a port is used twice",
         "de": "Update für ems-esp 3.10.x — Lesen mit API-Key ist Pflicht!\nIch kann Versionen <3.10.x nicht abwärtstesten \nInstallieren Sie diese Version nicht, wenn Ihre EMS-ESP-Version noch 3.9.x ist\nDer Port des Syslog-Servers wird an JS-Controller 8 gemeldet, der warnt",
@@ -80,19 +93,6 @@
         "pl": "naprawianie problemu na stronie głównej",
         "uk": "виправлення проблеми на головному",
         "zh-cn": "修复主控端问题"
-      },
-      "7.0.3": {
-        "en": "dependabot updates",
-        "de": "aktualisierungen von abhängigkeiten",
-        "ru": "обновления dependabot",
-        "pt": "atualizações do dependentebot",
-        "nl": "dependabot-updates",
-        "fr": "mises à jour de dermabot",
-        "it": "aggiornamenti dipendeabot",
-        "es": "actualizaciones de dependabot",
-        "pl": "aktualizacje zależności",
-        "uk": "оновлення залежності",
-        "zh-cn": "依赖更新"
       }
     },
     "titleLang": {
