@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "ems-esp",
-    "version": "7.1.0",
+    "version": "7.1.1",
     "news": {
+      "7.1.1": {
+        "en": "KM200 last12m recordings add invalid room/function enum members with duplicate adapter namespace #381\nInstance start deletes double enum entries now",
+        "de": "KM200 Last12m Recordings fügen ungültige Raum/Funktion mit doppeltem Adapter-Namespace hinzu #381\nInstance Start löscht jetzt Double-Enum-Einträge",
+        "ru": "В последних 12 миллиметрах записей KM200 добавлены недействительные элементы перечисления помещений и функций с дублированным пространством имён адаптера #381\nInstance Start теперь удаляет записи с двойным перечислением",
+        "pt": "As gravações KM200 last12m adicionam membros inválidos do enum de sala e função com o namespace #381\nInstance start exclui enumerações duplas agora",
+        "nl": "KM200 laatste 12 miljoen opnames voegen ongeldige enum-leden van de kamer/functie toe met een dubbele naamruimte van de adapter #381\nInstance start verwijdert nu dubbele opsommingstekens",
+        "fr": "Les enregistrements KM200 Last12m ajoutent des membres d'énumération de salle/fonction non valides avec un double espace #381\nInstance Start supprime les doubles entrées",
+        "it": "Gli ultimi 12 milioni di registrazioni di KM200 aggiungono membri enum non validi #381\nInstance start elimina i doppi enum ora",
+        "es": "Las grabaciones de los últimos 12 millones de KM200 añaden miembros no válidos de sala o función con un adaptador de nombre duplicado #381\nInstance start borra ahora las entradas de doble enumeración",
+        "pl": "Nagrania KM200 last12m dodają nieprawidłowe elementy enum pomieszczenia/funkcji z zduplikowaną przestrzenią nazw adaptera #381\nPoczątek instancji usuwa teraz podwójne wpisy enum",
+        "uk": "Записи KM200 last12m додають недійсні члени номера/функції з дублікатом простору імен адаптера #381\nЗапуск екземпляра тепер видаляє подвійні записи вилучення",
+        "zh-cn": "KM200 最近的 1200 万份录音添加了无效的房间/函数枚举成员，其中包含重复的适配器命名空间 #381\n实例启动现在会删除双枚举条目"
+      },
       "7.1.0": {
         "en": "Update for ems-esp 3.10.x",
         "de": "Update für EMS-ESP 3.10.x",
@@ -80,19 +93,6 @@
         "pl": "aktualizacje dependabot\nnaprawianie błędów podczas ponownego uruchamiania adaptera",
         "uk": "оновлення dependabot\nвиправлення помилок під час перезапуску адаптера",
         "zh-cn": "Dependabot 更新\n修复重启适配器时出现的错误"
-      },
-      "7.0.4": {
-        "en": "fixing issue on main",
-        "de": "Problembehebung auf der Hauptseite",
-        "ru": "Исправление проблемы в главном меню.",
-        "pt": "Corrigindo problema no servidor principal",
-        "nl": "Probleem oplossen op de hoofdpagina",
-        "fr": "Correction d'un problème sur le serveur principal",
-        "it": "risoluzione del problema sul principale",
-        "es": "Solucionando problema en principal",
-        "pl": "naprawianie problemu na stronie głównej",
-        "uk": "виправлення проблеми на головному",
-        "zh-cn": "修复主控端问题"
       }
     },
     "titleLang": {

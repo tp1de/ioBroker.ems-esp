@@ -43,13 +43,11 @@ German ioBroker forum: https://forum.iobroker.net/topic/45862/neuer-adapter-ems-
 > **Especially NOT any early versions !!!!**  
 >  
 > **I can not guarantee that the adpapter will still be working** 
-> **Do not expect me to react fast !!!**  
-
-### **WORK IN PROGRESS**
+> **Do not expect me to react fast !!!**
+### 7.1.1 (2026-12-22)
 * KM200 last12m recordings add invalid room/function enum members with duplicate adapter namespace #381
 * Instance start deletes double enum entries now
 
-## Changelog
 ### 7.1.0 (2026-12-15)
 * Update for ems-esp 3.10.x
 
@@ -64,10 +62,6 @@ German ioBroker forum: https://forum.iobroker.net/topic/45862/neuer-adapter-ems-
 * dependabot updates
 
 ### 7.0.8 (2026-07-05)
-* fixing issues detected by repository checker
-
-### 7.0.7 (2026-06-29)
-* dependabot updates
 * fixing issues detected by repository checker
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
