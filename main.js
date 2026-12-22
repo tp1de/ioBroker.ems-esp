@@ -109,6 +109,9 @@ async function main() {
         }
     } catch {}
 
+    // Issue #381: delete wrong duplicate Namespace-Members from Enums
+    await F.clean_duplicate_members(adapter);
+
     if (adapter.config.states_reorg) {
         await delete_states_emsesp();
     }
